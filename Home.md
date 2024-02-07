@@ -22,7 +22,7 @@
    send data to CreateProductView
 
 ## Errorsystem
-   Hvas er propblem
+   What is problem
    Console.log
    Show Error
 
