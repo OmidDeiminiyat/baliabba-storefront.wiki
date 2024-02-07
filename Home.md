@@ -17,9 +17,14 @@
 
 ## RecievedData
    check if data has Error
-   If error sen error to ShowError 
+   If error send error to ErrorSystem 
    else
    send data to CreateProductView
+
+## Errorsystem
+   Hvas er propblem
+   Console.log
+   Show Error
 
 ## CreateProductView
    Dependencies: id for a specefic section
