@@ -1,10 +1,10 @@
 ## Create a loading screen
    Dependencies: an Id for a specific part, and url
-   an gif or css animation 
+   a gif or css animation or text
    
 
 ## GetProductData
-   Dependencies: Products id to fetch product from database
+   Dependencies: fetch product from database
    fetch to get products
    send data to RecievedData
 
