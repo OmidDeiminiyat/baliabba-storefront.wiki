@@ -12,9 +12,25 @@
 ## RecievedData
    Dependencies: id of section for products, id of nav 
    check for Error
-   Create Product view
-   Create NavView
+   Send data to CreateProductView
    else
-   Create Error view
+   Send to ErrorSystem
+
+## ErrorSystem
+   What is problem
+   Console.log
+   Show Error
+
+## CreateProductView
+   Dependencies: id for a specefic section
+   Kill the Loading screen
+   create a ProductView
+
+
+## CreateCategoryView
+   Dependencies: id for a specific ul/li
+   Create a CategoryView
+
+
 
 
